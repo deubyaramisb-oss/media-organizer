@@ -1,0 +1,15 @@
+# Media Organizer
+
+Automated Python background service that monitors directories and sorts incoming media files.
+
+## Features
+- Real-time directory monitoring using watchdog.
+- Automated sorting for images and documents.
+- Extensible architecture for new file types.
+
+## Setup
+```bash
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+python main.py
