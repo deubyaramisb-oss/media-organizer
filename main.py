@@ -4,7 +4,7 @@ from watchdog.observers import Observer
 from watchdog.events import FileSystemEventHandler
 
 # Define target directory to watch and destination folders
-WATCH_DIR = Path.home() / "Downloads"
+WATCH_DIR = Path.home() / "Descargas"
 DEST_IMAGES = WATCH_DIR / "Organized_Images"
 DEST_DOCS = WATCH_DIR / "Organized_Docs"
 
